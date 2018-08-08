@@ -4,7 +4,7 @@ Users login using email and password. If authenticated, an RSA signed JWT access
 
 Ideally the password is hashed before being sent to server. But it’s plain for now.
 
-Access tokens are signed with asymmetric a RSA private key securely stored in authentication source. Only the public key needs to be distributed at public facing servers. Therefore multiple incoming requests can be verified without overloading the authentication system.
+Access tokens are signed with an asymmetric RSA private key securely stored in authentication source. Only the public key needs to be distributed at public facing servers. Therefore multiple incoming requests can be verified without overloading the authentication system.
 
 ## Authorization
 Platform users and admins are assigned roles, namely: “user” and “admin”. Resources have an attribute to indicate the owner.
